@@ -33,6 +33,18 @@ pnpm build    # build:css + astro check + astro build
 pnpm preview
 ```
 
+## Discoverability and bots
+
+The site should stay easy for search engines and AI agents to read. Its Cloudflare
+settings live in the dashboard, not in this repo, so they are recorded here:
+
+- **Bot Fight Mode stays off.** On the zone's plan it can't be given exceptions, and it
+  challenges legitimate fetches from cloud networks, such as link previews and AI
+  assistants fetching a page for a user. Don't turn it back on to harden the site.
+- **Bots are handled instead** by Cloudflare's AI crawler controls (training crawlers are
+  blocked) and a WAF custom rule that blocks common scanner paths (`.php`, `/wp-`,
+  `/.env`, `/.git/`).
+
 ## Merging and repo hygiene
 
 - **Only the maintainer merges.** The `main` ruleset restricts updates to the maintainer
