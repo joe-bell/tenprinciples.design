@@ -42,8 +42,8 @@ settings live in the dashboard, not in this repo, so they are recorded here:
   challenges legitimate fetches from cloud networks, such as link previews and AI
   assistants fetching a page for a user. Don't turn it back on to harden the site.
 - **Bots are handled instead** by Cloudflare's AI crawler controls (training crawlers are
-  blocked) and a WAF custom rule that blocks common scanner paths (`.php`, `/wp-`,
-  `/.env`, `/.git/`).
+  blocked) and a WAF custom rule that blocks common vulnerability-scanner paths. The
+  dashboard is the source of truth for both.
 
 ## Merging and repo hygiene
 
