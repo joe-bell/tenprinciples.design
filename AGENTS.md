@@ -20,8 +20,9 @@ Public repo, public site, open to outside contributions.
 
 - `src/principles/*.md` — the ten principles, one file each, `NN-` prefixed. The prefix is
   load-bearing: `src/pages/index.astro` parses it to sort and throws if it can't.
-- `src/pages/` — `index.astro`, `404.astro`, `manifest.webmanifest.ts`, and `api/event.ts`
-  (the only non-prerendered route, a proxy for Plausible).
+- `src/pages/` — `index.astro`, `404.astro`, `manifest.webmanifest.ts`, `sitemap.xml.ts` (a
+  one-URL sitemap for crawlers), and `api/event.ts` (the only non-prerendered route, a
+  proxy for Plausible).
 - `src/config.ts` — site title, description, and attribution.
 
 ## Commands

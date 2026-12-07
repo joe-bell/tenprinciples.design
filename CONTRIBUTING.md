@@ -8,9 +8,25 @@ Inside of the [Astro](https://astro.build) project, you'll see the following fol
 /
 ├── public/
 ├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+│   ├── config.ts
+│   ├── content.config.ts
+│   ├── layouts/
+│   │   └── root.astro
+│   ├── pages/
+│   │   ├── 404.astro
+│   │   ├── api/
+│   │   │   └── event.ts
+│   │   ├── index.astro
+│   │   ├── manifest.webmanifest.ts
+│   │   └── sitemap.xml.ts
+│   ├── principles/
+│   │   └── NN-*.md
+│   ├── styles/
+│   │   └── input.css
+│   └── utils.ts
+├── astro.config.ts
+├── package.json
+└── wrangler.jsonc
 ```
 
 Astro looks for `.md` files in the `src/principles/` directory. Each principle is exposed as a list in `index.astro`.
