@@ -6,3 +6,11 @@ ignoredBuiltDependencies:
   - "@parcel/watcher"
   - esbuild
   - workerd
+
+# Scoped security overrides for development-only dependencies. Drop each one
+# once its parent resolves a patched version on its own.
+overrides:
+  # GHSA-37g9-w4hg-h9qr, fixed in 8.23.1. @cloudflare/vite-plugin and
+  # miniflare both resolve an affected ws.
+  "@cloudflare/vite-plugin>ws": "8.23.1"
+  "miniflare>ws": "8.23.1"
