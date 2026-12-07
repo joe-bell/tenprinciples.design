@@ -9,6 +9,7 @@ Inside of the [Astro](https://astro.build) project, you'll see the following fol
 ├── public/
 ├── src/
 │   ├── config.ts
+│   ├── content.config.ts
 │   ├── layouts/
 │   │   └── root.astro
 │   ├── pages/
@@ -20,8 +21,10 @@ Inside of the [Astro](https://astro.build) project, you'll see the following fol
 │   │   └── sitemap.xml.ts
 │   ├── principles/
 │   │   └── NN-*.md
-│   └── styles/
-│       └── input.css
+│   ├── styles/
+│   │   └── input.css
+│   └── utils.ts
+├── astro.config.ts
 ├── package.json
 └── wrangler.jsonc
 ```
