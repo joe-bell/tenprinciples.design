@@ -58,9 +58,10 @@ settings live in the dashboard, not in this repo, so they are recorded here:
   automation, or plans. Describe the change itself and nothing about where it
   came from.
 
-## Reviewing
+## Code Review Rules
 
 Two checks are required on every pull request: the `prettier` CI job
 (`prettier --check`) and `Workers Builds: tenprinciples-design`, which runs
-`pnpm run build` in Cloudflare. There are no tests. Read
-[REVIEW.md](./REVIEW.md) before reviewing a pull request.
+`pnpm run build` in Cloudflare. There are no tests. [REVIEW.md](./REVIEW.md)
+holds the review rules: every reviewer (Codex Code Review, `@claude` or a
+person) reads it in full and applies it to the diff.
