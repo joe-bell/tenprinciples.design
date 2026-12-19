@@ -1,5 +1,10 @@
 {
   "extends": "astro/tsconfigs/strictest",
+  "include": [
+    "${configDir}/.astro/types.d.ts",
+    "${configDir}/.cloudflare/types/index.d.ts",
+    "${configDir}/**/*"
+  ],
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {

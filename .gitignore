@@ -3,6 +3,7 @@ src/styles/output.css
 
 # build output
 .astro
+.cloudflare
 .wrangler
 dist/
 
