@@ -3,6 +3,7 @@ src/styles/output.css
 
 # build output
 .astro
+.cloudflare
 .wrangler
 dist/
 
@@ -16,7 +17,7 @@ yarn-error.log*
 pnpm-debug.log*
 
 
-# environment variables and local Wrangler secrets
+# environment variables and local Worker secrets
 .env
 .env.*
 .dev.vars
