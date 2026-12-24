@@ -6,7 +6,9 @@ Public repo, public site, open to outside contributions.
 ## Stack
 
 - **Astro 7**, `output: "static"`, deployed to **Cloudflare Workers** via
-  `@astrojs/cloudflare` (`wrangler.jsonc`).
+  `@astrojs/cloudflare`, configured in `cloudflare.config.ts` (from `cf/config`). The
+  adapter adds the server entrypoint and `ASSETS` binding; build output goes to
+  `.cloudflare/output/v1/` and binding types to `.cloudflare/types/` (both gitignored).
 - **Tailwind 4** built as a **separate step** — `build:css` runs the Tailwind CLI into
   `src/styles/output.css` (gitignored), which `src/layouts/root.astro` inlines with `?raw`.
 - **pnpm** (see `packageManager`), **Node 24** (`.node-version`, and `engine-strict=true` in
