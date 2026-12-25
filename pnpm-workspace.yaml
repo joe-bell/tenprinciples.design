@@ -14,3 +14,10 @@ overrides:
   # miniflare both resolve an affected ws.
   "@cloudflare/vite-plugin>ws": "8.23.1"
   "miniflare>ws": "8.23.1"
+  # svgo 4.1.0 (via astro) requires css-select ^6 and css-what ^7, so it
+  # resolves the domutils 3.x behind css-select 6 (GHSA-42h4-gpjh-8xhf,
+  # GHSA-67qx-9g9r-35qr, GHSA-f3vc-4w2g-4762, GHSA-5pwf-qwq7-cwxj,
+  # GHSA-pvqx-4ghw-x6gp, GHSA-qx47-vpjg-465w) and css-what 7.x
+  # (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff).
+  "svgo>css-select": "7.0.0"
+  "svgo>css-what": "8.1.0"
