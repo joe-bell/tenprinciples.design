@@ -41,7 +41,7 @@ nothing validates content shape. That check is yours.
 
 ## 3. The build runs in Cloudflare, not GitHub Actions
 
-`pnpm build` is `build:css && astro check && astro build`. The required
+`pnpm build` is `build:css && cf workers types && astro check && astro build`. The required
 `Workers Builds: tenprinciples-design` check runs it on every pull request and uploads a
 preview version, so a failing build blocks the merge. A passing build says nothing about
 how the page looks: for anything touching `src/`, open the preview before approving.

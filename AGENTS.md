@@ -32,7 +32,7 @@ Public repo, public site, open to outside contributions.
 ```sh
 pnpm install
 pnpm dev
-pnpm build    # build:css + astro check + astro build
+pnpm build    # build:css + cf workers types + astro check + astro build
 pnpm preview
 ```
 
